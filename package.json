@@ -1,0 +1,8 @@
+{
+  "name": "ugc-deconstructor",
+  "version": "1.0.0",
+  "description": "Deconstruct winning UGC videos and generate production-ready Sora 2 prompts with high-fidelity character consistency.",
+  "keywords": ["ugc", "prompt-generation", "sora-2", "ai-video", "character-consistency"],
+  "author": "",
+  "license": "MIT"
+}
